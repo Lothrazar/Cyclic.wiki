@@ -1,7 +1,7 @@
 1. Items
-* Charms
-* Tools
-* Other
+  * Charms
+  * Tools
+  * Other
 2. Blocks
-* Uncrafting Grinder
-* Harvester
+  * Uncrafting Grinder
+  * Harvester
