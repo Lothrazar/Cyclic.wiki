@@ -9,6 +9,7 @@
     * [Speed Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Speed-Charm)
   * Tools
     * [Piston Scepter](https://github.com/PrinceOfAmber/Cyclic/wiki/Piston-Scepter)
+    * [Garden Scythe](https://github.com/PrinceOfAmber/Cyclic/wiki/Garden-Scythe)
   * Other
 2. Blocks
   * Uncrafting Grinder
