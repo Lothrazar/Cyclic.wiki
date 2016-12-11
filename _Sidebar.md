@@ -10,6 +10,7 @@
   * [Auto Torch](#)
   * [Cyclic Building Scepter](#)
   * [Empty Sack of Holding](#)
+  * [Ender Wings](#)
   * [Ender Book](#)
   * [Ender Sack](#)
   * [Ender Orb](#)
@@ -23,6 +24,11 @@
   * [Water Froster](#)
   * [Water Splasher](#)
   * [Water Spreader](#)
+* Consumeables
+  * [Corrupted Chorus](#)
+  * [Inventory & Crafting Upgrades](#)
+  * [Heart Container](#)
+  * [Horse Upgrade Carrots](#)
 * Projectiles
   * [Ender Blaze](#)
   * [Ender Bomb](#)
@@ -64,3 +70,6 @@
   * [Nether Ore](#)
   * [Biome Crops](#)
   * [River Gold](#)
+* Gear
+  * [Emerald Gear](#)
+  * [Sandstone Tools](#)
