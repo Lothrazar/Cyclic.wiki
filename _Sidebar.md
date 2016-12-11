@@ -2,7 +2,11 @@
   * Charms
     * [Wing Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Wing-Charm)
     * [Fire Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Fire-Charm)
-    * Water Charm
+    * [Water Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Water-Charm)
+    * Sailor Charm
+    * Antidote Charm
+    * Void Charm
+    * Speed Charm
   * Tools
   * Other
 2. Blocks
