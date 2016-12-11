@@ -6,7 +6,7 @@
     * [Sailor Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Sailor-Charm)
     * [Antidote Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Antidote-Charm)
     * [Void Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Void-Charm)
-    * Speed Charm
+    * [Speed Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Speed-Charm)
   * Tools
   * Other
 2. Blocks
