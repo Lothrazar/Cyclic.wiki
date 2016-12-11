@@ -1,4 +1,4 @@
-1. Items
+* Items
   * Charms
     * [Wing Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Wing-Charm)
     * [Fire Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Fire-Charm)
@@ -15,8 +15,24 @@
     * [Ender Sack](#)
     * [Sack of Storage](#)
     * [Empty Sack of Holding](#)
-    * []()
+    * [Spawn Detector](#)
+    * [Prospector](#)
+    * [Ender Orb](#)
+    * [Ender Orb Translocator](#)
   * Other
-2. Blocks
-  * Uncrafting Grinder
-  * Harvester
+* Machines
+  * [Uncrafting Grinder](#)
+  * [Harvester](#)
+  * [Structure Builder](#)
+  * [Block Miner](#)
+  * [Block Miner Advanced](#)
+  * [Controlled Miner](#)
+  * [Block Placer](#)
+  * [Automated User](#)
+  * [Password Detector](#)
+  * [Automated Fishing Net](#)
+* World Gen
+  * [End Ore](#)
+  * [Nether Ore](#)
+  * [Biome Crops](#)
+  * [River Gold](#)
