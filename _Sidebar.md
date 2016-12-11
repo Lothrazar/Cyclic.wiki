@@ -8,6 +8,7 @@
   * [Speed Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Speed-Charm)
 * Tools
   * [Auto Torch](#)
+  * [Cave Finder](#)
   * [Cyclic Building Scepter](#)
   * [Empty Sack of Holding](#)
   * [Ender Wings](#)
