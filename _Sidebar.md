@@ -8,6 +8,7 @@
     * [Void Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Void-Charm)
     * [Speed Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Speed-Charm)
   * Tools
+    * [Piston Scepter](https://github.com/PrinceOfAmber/Cyclic/wiki/Piston-Scepter)
   * Other
 2. Blocks
   * Uncrafting Grinder
