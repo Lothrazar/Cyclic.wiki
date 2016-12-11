@@ -10,6 +10,12 @@
   * Tools
     * [Piston Scepter](https://github.com/PrinceOfAmber/Cyclic/wiki/Piston-Scepter)
     * [Garden Scythe](https://github.com/PrinceOfAmber/Cyclic/wiki/Garden-Scythe)
+    * [Auto Torch](#)
+    * [Ender Book](#)
+    * [Ender Sack](#)
+    * [Sack of Storage](#)
+    * [Empty Sack of Holding](#)
+    * []()
   * Other
 2. Blocks
   * Uncrafting Grinder
