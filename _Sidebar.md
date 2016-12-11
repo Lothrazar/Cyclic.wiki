@@ -19,7 +19,15 @@
     * [Prospector](#)
     * [Ender Orb](#)
     * [Ender Orb Translocator](#)
-  * Other
+  * Projectiles
+    * [Ender Bomb](#)
+    * [Ender Shears](#)
+    * [Ender Lightning](#)
+    * [Ender Snow](#)
+    * [Ender Torch](#)
+    * [Ender Fishhook](#)
+    * [Ender Water](#)
+    * [Ender Dungeonfinder](#)
 * Machines
   * [Uncrafting Grinder](#)
   * [Harvester](#)
