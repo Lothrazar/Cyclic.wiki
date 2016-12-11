@@ -5,7 +5,7 @@
     * [Water Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Water-Charm)
     * [Sailor Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Sailor-Charm)
     * [Antidote Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Antidote-Charm)
-    * Void Charm
+    * [Void Charm](https://github.com/PrinceOfAmber/Cyclic/wiki/Void-Charm)
     * Speed Charm
   * Tools
   * Other
