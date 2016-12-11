@@ -1,4 +1,4 @@
-This item detects when you are on fire, and gives you a short burst of fire protection automatically (10 seconds).  Not as efficient as using potions, but its more convenient.  A safe bet for reckless nether adventurers.
+This item detects when you are on fire, and gives you a short burst of fire protection automatically (10 seconds).  Not as cost-efficient as using potions, but its more convenient.  A safe bet for reckless nether adventurers.
 
 It will stop working when the durability runs out.  Recharged using a Blaze Rod.
 
