@@ -28,6 +28,15 @@
     * [Ender Fishhook](#)
     * [Ender Water](#)
     * [Ender Dungeonfinder](#)
+  * Potions
+    * [Haste](#)
+    * [Resistance](#)
+    * [Levitation](#)
+    * [Luck](#)
+    * [Slowfall](#)
+    * [Health Boost](#)
+    * [Magnet](#)
+    * [Waterwalk](#)
 * Machines
   * [Uncrafting Grinder](#)
   * [Harvester](#)
