@@ -1,0 +1,1 @@
+This item detects when you are on fire, and gives you a short burst of fire protection automatically.  Not as efficient as using potions, but its more convenient.  A safe bet for reckless nether adventurers.
