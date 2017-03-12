@@ -50,7 +50,7 @@
   * Magnet
   * Waterwalk
 * Machines
-  * Automated Fishing Net
+  * [Automated Fishing Net](Automatic-Fishing-Net)
   * Automated User
   * Block Miner
   * Block Miner Advanced
