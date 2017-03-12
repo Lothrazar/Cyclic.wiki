@@ -27,7 +27,7 @@
   * Water Spreader
 * Consumeables
   * Corrupted Chorus
-  * [Inventory & Crafting Upgrades](#)
+  * Inventory & Crafting Upgrades
   * Heart Container
   * Horse Upgrade Carrots
 * Projectiles
