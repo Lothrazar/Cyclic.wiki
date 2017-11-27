@@ -1,4 +1,5 @@
 * Charms
+  * [Air Charm](Air-Charm)
   * [Wing Charm](Wing-Charm)
   * [Fire Charm](Fire-Charm)
   * [Water Charm](Water-Charm)
