@@ -1,4 +1,0 @@
-Void Charm protects you from dying in the void.  In any dimension, if you fall below void level (below y=-30) it will teleport you up to y=256.  This stops you from dying in the void where all your stuff will be lost.  Great if you are flying with elytra in the end.  Even if you don't have the wings, you have a chance to land on solid ground with an ender pearl, or even the regular way.  (Dying on land is better than the void so your items still survive.)
-
-
-Also all charms have optional support for Bauble API, meaning the work from your inventory, and also from a Bauble slot if that mod is installed
